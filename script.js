@@ -8,7 +8,7 @@ const ROCAMAR_1_IMAGES = Array.from(
 );
 
 const ROCAMAR_2_IMAGES = Array.from(
-  { length: 40 },
+  { length: 36 },
   (_, index) => `propiedades/rocamar2/${index + 1}.jpeg`
 );
 
@@ -143,16 +143,16 @@ const PROPERTY_DATA = [
   },
   {
     id: "rocamar-2",
-    name: "Rocamar 2",
+    name: "Lodge Costa Brava",
     category: "Un respiro junto al mar",
     location: "Av. Borgoño 19300, Concón",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Av.%20Borgo%C3%B1o%2019300%2C%20Conc%C3%B3n",
-    description: "Un espacio luminoso para desconectar, recargar energías y disfrutar cada momento.Hermoso Depto, 1 Linea Roca Mar Sector Costa Brava se encuentra a solo 9 min a pie de Playa de Los Lilenes y ofrece alojamiento en Concón con jardín y terraza, además de recepción 24 horas. Este apartamento ofrece wifi gratis, una cocina totalmente equipada y un patio. Se ofrece TV de pantalla plana con canales por cable.Se puede disfrutar de la piscina cubierta en el apartamento.A las parejas les encanta la ubicación — Le han puesto un 9,6 para viajes de dos personas.",
+    description: "Lodge Costa Brava, 1 linea. Departamento con vista al mar, que cuenta con bañera de hidromasaje, se encuentra en Concón. Este alojamiento ofrece piscina privada, wifi gratis y parking privado gratis.Este apartamento tiene acceso directo a un balcón con vistas al jardín y cuenta con 1 dormitorio y cocina totalmente equipada. Se ofrece TV de pantalla plana.Playa de Los Lilenes está a 14 min a pie del alojamiento. El aeropuerto (Aeropuerto Arturo Merino Benítez) está a 124 km.",
     accommodationDetails: "3 huéspedes · 1 habitación · 3 camas · 1 baño",
     price: "",
     images: ROCAMAR_2_IMAGES,
-    coverImage: ROCAMAR_2_IMAGES[1],
-    bookingUrl: "https://www.booking.com/hotel/cl/hermoso-depto-1linea-roca-mar-sector-costa-brava.es.html?label=mkt123sc-502d6985-0800-40f6-a21f-2c20dc777f06&sid=38c2de9a2fe8101fab09c0ac55739435&dist=0&keep_landing=1&sb_price_type=total&type=total&",
+    coverImage: "propiedades/rocamar2/16.jpeg",
+    bookingUrl: "https://www.booking.com/hotel/cl/lodge-costa-brava-1-linea-apartment-with-ocean-view.es.html?label=gen173nr-10CAsoL0IzbG9kZ2UtY29zdGEtYnJhdmEtMS1saW5lYS1hcGFydG1lbnQtd2l0aC1vY2Vhbi12aWV3SDNYBGgviAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAK-24rZBsACAdICJDFjOTg5ZmQzLTM4ZDEtNDRlNi04YzhiLTlmZmM0OTg2NDVjZNgCAeACAQ&sid=8573df089fc1a3438a92498b899fd18a&dist=0&keep_landing=1&sb_price_type=total&type=total&chal_t=1797537026162&force_referer=",
     airbnbUrl: "https://www.airbnb.cl/rooms/49380035?guests=1&adults=1&s=67&unique_share_id=501da11d-fc8e-4e52-92ad-f94bb9f98f50",
     videoUrl: "https://youtube.com/shorts/2cW-TPRv_LA"
   }
