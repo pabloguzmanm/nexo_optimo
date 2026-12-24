@@ -129,7 +129,7 @@ const PROPERTY_DATA = [
   },
   {
     id: "rocamar-1",
-    name: "Rocamar 1",
+    name: "Roca Mar Sector Costa Brava",
     category: "Un respiro junto al mar",
     location: "Av. Borgoño 19300, Concón",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Av.%20Borgo%C3%B1o%2019300%2C%20Conc%C3%B3n",
